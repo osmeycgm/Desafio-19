@@ -7,20 +7,23 @@ import {LoginPage} from './Components/Navegacion/Forms/LoginPage'
 import { RegisterPage } from './Components/Navegacion/Forms/RegisterPage'
 import { Header } from './Components/Home/Header/Header'
 import Cart from './Components/Navegacion/Forms/Cart'
+import { Pizza } from './Components/Pizza/Pizza'
 
 
 function App() {
   return (
     <>
     <Navegacion/>
+     {/*<Home/>*/}
+    {/*<Header/>*/}
     {/* <LoginPage/> */}
     {/* <RegisterPage/> */}
-    <Home/>
-    {/*<Header/>*/}
-  {/*<Cart />*/}
+    {/*<Cart />*/}
+    <Pizza />
     <Footer />
     </>
   )
 }
 
 export default App
+  

@@ -61,3 +61,17 @@
   font-size: 0.95rem;
   line-height: 1.6;
 }
+#Card-Api {
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+flex-wrap: wrap;
+}
+#Card-Api div{
+  display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+flex-wrap: wrap;
+}
